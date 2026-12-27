@@ -27,12 +27,4 @@ published = "2026-12-27"
 game = "26.4.1"
 file = "ChocLite-V1.0.1.zip"
 sha256 = "03c69426c1127f8fbda0a3ae7e9b2a23fb065b1fad93e9e20d6a4017cee22627"
-changelog = "Update shader metadata and branding for ChocLite 1.0.1; add project documentation and automated ZIP builds."
-
-[[versions]]
-version = "1.0.1"
-published = "2026-12-28"
-game = "26.4.1"
-file = "ChocLite-V1.0.1.zip"
-sha256 = "03c69426c1127f8fbda0a3ae7e9b2a23fb065b1fad93e9e20d6a4017cee22627"
 changelog = "Previously, this shader used several files from chocapic13 and light shaders. Now this shader no longer uses some files from those 2 shaders and I recreated them."
